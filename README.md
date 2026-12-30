@@ -1,5 +1,9 @@
 # VAT Exemption Reason on E-Invoice Lines (BT-X-96, BT-X-97)
 
+**Replaced by [`account_einvoice_valid_data`](https://github.com/graealex/account_einvoice_valid_data)**, which
+contains this correction together with the others for the same file. This module is not maintained any further:
+install that one, then uninstall this one.
+
 Odoo 20 writes the VAT exemption reason of a ZUGFeRD / Factur-X invoice, as text and as code, into the VAT breakdown at
 the foot of the invoice only. The tax of each line carries its type, category and rate and no reason.
 
